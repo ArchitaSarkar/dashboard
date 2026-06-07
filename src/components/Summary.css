@@ -1,0 +1,92 @@
+.summary-container {
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.username h6 {
+  margin: 0;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #ddd;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.section {
+  margin-bottom: 1.5rem;
+}
+
+.section span p {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.data {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.data .first {
+  flex: 1 1 45%;
+}
+
+.data .first h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.data .first p {
+  margin: 0.2rem 0 0 0;
+}
+
+.data .second {
+  flex: 1 1 45%;
+}
+
+.data .second p {
+  margin: 0.3rem 0;
+}
+
+.data .second span {
+  font-weight: 600;
+}
+
+.profit {
+  color: green;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .data {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .data .first,
+  .data .second {
+    flex: 1 1 100%;
+    margin-bottom: 0.75rem;
+  }
+
+  .data .first h3 {
+    font-size: 1.3rem;
+  }
+
+  .data .second p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .data .first h3 {
+    font-size: 1.1rem;
+  }
+
+  .data .second p {
+    font-size: 0.9rem;
+  }
+}

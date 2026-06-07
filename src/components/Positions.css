@@ -1,0 +1,41 @@
+.positions-table-wrapper {
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.positions-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.positions-table th,
+.positions-table td {
+  padding: 0.5rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.profit {
+  color: green;
+}
+
+.loss {
+  color: red;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .positions-table th,
+  .positions-table td {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .positions-table th,
+  .positions-table td {
+    padding: 0.3rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}

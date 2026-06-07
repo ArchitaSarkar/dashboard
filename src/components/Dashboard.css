@@ -1,0 +1,82 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background-color: #f8f9fa;
+}
+
+/* Sidebar (WatchList) */
+.dashboard-container > *:first-child {
+  flex: 0 0 280px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Main Content */
+.content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  background-color: #fafafa;
+}
+
+/* Headings & Text styling */
+.content h1,
+.content h2,
+.content h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* Smooth scroll */
+.content::-webkit-scrollbar {
+  width: 8px;
+}
+.content::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* ---------- 📱 RESPONSIVENESS ---------- */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .dashboard-container > *:first-child {
+    flex: 0 0 220px;
+  }
+
+  .content {
+    padding: 16px;
+  }
+}
+
+/* Mobiles (≤768px) */
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .dashboard-container > *:first-child {
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    box-shadow: none;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .content {
+    padding: 12px;
+  }
+}
+
+/* Very small screens (≤480px) */
+@media (max-width: 480px) {
+  .content {
+    padding: 8px;
+  }
+}

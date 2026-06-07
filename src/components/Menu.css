@@ -1,0 +1,105 @@
+/* Sidebar container */
+.menu-container {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #fff;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  box-sizing: border-box;
+  position: fixed;
+}
+
+/* Logo */
+.logo {
+  width: 50px;
+  margin-bottom: 2rem;
+}
+
+/* Menu list */
+.menus ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menus li {
+  margin-bottom: 1rem;
+}
+
+.menu {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.menu.selected {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+/* Profile section */
+.profile {
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+  cursor: pointer;
+  position: relative;
+}
+
+.avatar {
+  background-color: #ccc;
+  padding: 0.5rem;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 120px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.profile-dropdown p {
+  padding: 0.5rem 1rem;
+  margin: 0;
+  cursor: pointer;
+}
+
+.profile-dropdown p:hover {
+  background-color: #f0f0f0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .menu-container {
+    width: 100%;
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 0.5rem 1rem;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .menus ul {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .menus li {
+    margin-bottom: 0;
+  }
+
+  .profile {
+    margin-left: auto;
+  }
+}

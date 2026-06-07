@@ -1,0 +1,150 @@
+/* ====== General Page Layout ====== */
+.funds {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #0d1117;
+  color: #fff;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.funds p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+/* ====== Buttons ====== */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.btn-green {
+  background-color: #00c853;
+  color: #fff;
+}
+
+.btn-green:hover {
+  background-color: #00a844;
+}
+
+.btn-blue {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.btn-blue:hover {
+  background-color: #005ecb;
+}
+
+/* ====== Row and Column Layout ====== */
+.row {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 1rem;
+}
+
+.col {
+  flex: 1;
+  min-width: 300px;
+  background: #161b22;
+  border-radius: 10px;
+  padding: 1.5rem;
+  color: #e6edf3;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ====== Table Layout ====== */
+.table {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 0.6rem;
+  column-gap: 0.6rem;
+}
+
+.data {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0.3rem;
+  border-bottom: 1px solid #2a2f36;
+}
+
+.data p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.data .imp {
+  font-weight: bold;
+}
+
+.colored {
+  color: #00c853;
+}
+
+/* ====== Commodity Section ====== */
+.commodity {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.commodity p {
+  margin-bottom: 1rem;
+  color: #c9d1d9;
+}
+
+/* ====== Responsive Design ====== */
+
+/* Tablets (≤ 992px) */
+@media (max-width: 992px) {
+  .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .col {
+    width: 90%;
+  }
+}
+
+/* Mobile (≤ 600px) */
+@media (max-width: 600px) {
+  .funds {
+    padding: 1.2rem 0.8rem;
+  }
+
+  .funds p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .col {
+    padding: 1rem;
+  }
+
+  .table {
+    grid-template-columns: 1fr;
+  }
+
+  .data {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .data p {
+    font-size: 0.9rem;
+  }
+}
